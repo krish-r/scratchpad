@@ -1,10 +1,10 @@
 module github.com/krish-r/scratchpad
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/spf13/cobra v1.6.1
-	golang.org/x/text v0.6.0
+	golang.org/x/text v0.39.0
 )
 
 require (
